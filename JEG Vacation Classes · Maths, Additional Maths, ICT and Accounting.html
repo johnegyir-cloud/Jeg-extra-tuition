@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JEG Vacation Classes · Maths, Additional Maths, ICT and Accounting</title>
+<meta name="claude:search" content="Website for JEG Vacation Classes, a tutoring service in Takoradi, Ghana, with live online lessons worldwide. Offers Mathematics, Additional Mathematics, ICT and Accounting for JHS and SHS learners, including BECE and WASSCE preparation. Visitors read about the tutor, see subjects and topics, and send a lesson request by WhatsApp. Looks like an exercise-book page in green and gold.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📐%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FBFAF6; --grid:#DCE6DF; --ink:#14213D; --muted:#4A5568;
+  --green:#0F5B3A; --on-green:#FFFFFF; --gold:#F2B705; --pen:#C62828; --line:#CBD5CE; --panel:#FFFFFF;
+  --head:"Bricolage Grotesque","Trebuchet MS",Arial,sans-serif;
+  --body:"Source Sans 3","Segoe UI",Arial,sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--paper:#0E1A14;--grid:#1B2B22;--ink:#EEF2EC;--muted:#A9B6AD;--green:#4CC38A;--on-green:#08130D;--pen:#FF7A7A;--line:#2A3B31;--panel:#142219}
+}
+:root[data-theme="dark"]{--paper:#0E1A14;--grid:#1B2B22;--ink:#EEF2EC;--muted:#A9B6AD;--green:#4CC38A;--on-green:#08130D;--pen:#FF7A7A;--line:#2A3B31;--panel:#142219}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0;font-weight:700;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:1rem}
+p{margin:0 0 1rem;max-width:62ch}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.25rem}
+.brand{font:700 1.15rem var(--head);text-decoration:none}
+.btn{display:inline-block;background:var(--green);color:var(--on-green);font:600 1rem var(--body);padding:.8rem 1.25rem;border-radius:.4rem;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.hero{background:
+  linear-gradient(var(--grid) 1px,transparent 1px) 0 0/100% 2rem,
+  linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/2rem 100%;
+  border-bottom:3px solid var(--green)}
+.hero .wrap{display:grid;gap:2rem;padding-top:2rem;padding-bottom:3rem}
+@media(min-width:56rem){.hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center;padding-top:3rem;padding-bottom:4rem}}
+.hero h1{font-size:clamp(2.3rem,6.5vw,3.9rem);margin-bottom:1.25rem}
+.hero p.lead{font-size:1.2rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.sheet{background:var(--panel);border:2px solid var(--ink);border-radius:.3rem;padding:1.25rem 1.4rem 2.6rem;font:500 1.25rem/2 "Bradley Hand","Segoe Print","Comic Sans MS",cursive;box-shadow:6px 6px 0 var(--gold);position:relative}
+.sheet .q{font:700 .95rem var(--body);color:var(--muted);line-height:1.4;margin-bottom:.5rem}
+.sheet .st{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px dashed var(--line)}
+.sheet .st small{font:400 .85rem var(--body);color:var(--muted)}
+.sheet .ans{color:var(--pen);font-weight:700;border-bottom:0;margin-top:.25rem}
+.sheet .mark{position:absolute;right:1rem;bottom:.6rem;color:var(--pen);font:700 1.1rem var(--body);transform:rotate(-6deg)}
+section{padding:3.5rem 0}
+.alt{background:var(--panel);border-block:1px solid var(--line)}
+.subj{list-style:none;margin:1.5rem 0 0;padding:0;border-top:2px solid var(--ink)}
+.subj li{display:grid;gap:.5rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+@media(min-width:44rem){.subj li{grid-template-columns:14rem 1fr;gap:2rem}}
+.subj b{font:700 1.25rem var(--head)}
+.subj span{color:var(--muted)}
+.quals{list-style:none;margin:1.25rem 0 0;padding:0;display:grid;gap:1rem}
+.quals li{border-left:4px solid var(--gold);padding-left:1rem}
+.quals b{display:block;font:700 1.15rem var(--head)}
+.quals span{color:var(--muted)}
+.two{display:grid;gap:1.5rem}
+@media(min-width:44rem){.two{grid-template-columns:1fr 1fr}}
+.box{border:2px solid var(--ink);padding:1.25rem;border-radius:.3rem;background:var(--paper)}
+.box h3{margin-bottom:.6rem;font-size:1.3rem}
+.box ul{margin:0;padding-left:1.2rem}
+.box li{margin:.25rem 0}
+.price{font:700 2.4rem/1 var(--head);color:var(--green);margin:0 0 .6rem}
+.price small{font:600 1rem var(--body);color:var(--muted)}
+#book{border-top:1px solid var(--line)}
+form{display:grid;gap:1rem;max-width:34rem}
+label{display:grid;gap:.3rem;font-weight:600}
+input,select{font:inherit;padding:.7rem .8rem;border:2px solid var(--ink);border-radius:.3rem;background:var(--paper);color:var(--ink);width:100%}
+.contact{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--line)}
+footer{padding:2rem 0 2.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top">JEG Vacation Classes</a>
+  <a class="btn" href="#book">Book a lesson</a>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Quality teaching. Excellent results.</h1>
+      <p class="lead">Mathematics, Additional Mathematics, ICT and Accounting lessons for JHS and SHS learners, face to face in Takoradi and live online in Ghana and beyond.</p>
+      <div class="cta">
+        <a class="btn" href="#book">Request a lesson</a>
+        <a class="btn ghost" href="#subjects">See subjects</a>
+      </div>
+    </div>
+    <div class="sheet" aria-label="Example of a worked maths problem">
+      <div class="q">Solve for x: 2x + 6 = 14</div>
+      <div class="st"><span>2x = 14 − 6</span><small>move 6 across</small></div>
+      <div class="st"><span>2x = 8</span><small>simplify</small></div>
+      <div class="st ans"><span>x = 4</span><small>divide by 2</small></div>
+      <div class="mark">Every step explained ✓</div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About the tutor</h2>
+    <p>JEG Vacation Classes is led by an experienced Mathematics Educator, Mathematical Scientist and Chartered Accountant with 9 years of teaching experience.</p>
+    <p>With a strong background in Mathematics Education, Mathematical Sciences and Accounting, the tutor helps learners understand difficult concepts, build problem-solving skills and achieve academic excellence.</p>
+    <ul class="quals">
+      <li><b>MSc Mathematical Sciences</b><span>African Institute for Mathematical Sciences (AIMS), 2024–2026</span></li>
+      <li><b>Chartered Accountant</b><span>Institute of Chartered Accountants, Ghana (ICAG), 2021–2024</span></li>
+      <li><b>BSc Mathematics Education, First Class Honours</b><span>University of Education, Winneba (UEW), 2013–2017</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt" id="subjects">
+  <div class="wrap">
+    <h2>Subjects offered</h2>
+    <ul class="subj">
+      <li><b>Mathematics</b><span>JHS Mathematics, SHS Core Mathematics, Number and Numeration, Algebra, Geometry and Mensuration, Trigonometry, Statistics and Probability, and BECE and WASSCE preparation.</span></li>
+      <li><b>Additional Mathematics</b><span>Algebra and Functions, Surds and Indices, Sequences and Series, Binomial Theorem, Differentiation, Integration, Vectors, Trigonometry, Coordinate Geometry, and examination preparation.</span></li>
+      <li><b>ICT</b><span>Computer Fundamentals, Hardware and Software, Operating Systems, Word Processing, Spreadsheets, Presentation Software, Computer Networks, Internet and Digital Literacy, and ICT examination preparation.</span></li>
+      <li><b>Accounting</b><span>Introduction and Principles of Accounting, Double-Entry Bookkeeping, Journals and Ledgers, Trial Balance, Final Accounts, Bank Reconciliation, Financial Statements, and Cost and Management Accounting.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Who we teach and how</h2>
+    <div class="two">
+      <div class="box"><h3>Learners</h3>
+        <ul>
+          <li>JHS 1, JHS 2 and JHS 3</li>
+          <li>SHS 1, SHS 2 and SHS 3</li>
+          <li>Learners preparing for BECE and WASSCE</li>
+          <li>International learners who want online academic support</li>
+        </ul>
+      </div>
+      <div class="box"><h3>Mode of delivery</h3>
+        <ul>
+          <li>Live online lessons on digital learning platforms</li>
+          <li>Face-to-face lessons in Takoradi and surrounding areas</li>
+          <li>Individual and group tutoring</li>
+          <li>Examination preparation, revision and academic support</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="fees">
+  <div class="wrap">
+    <h2>Fees</h2>
+    <div class="two">
+      <div class="box"><p class="price">GH₵50<small> per hour</small></p><h3>Face-to-face lessons</h3><p>Transportation is not included in the fee.</p></div>
+      <div class="box"><p class="price">GH₵50<small> per hour</small></p><h3>Live online lessons</h3><p>Ghana and beyond.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Teaching philosophy</h2>
+    <p>Every learner can achieve academic excellence when concepts are properly explained, learning is structured and there are enough chances to practise.</p>
+    <p>Our approach stresses conceptual understanding, practical application, guided problem-solving and examination readiness.</p>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap">
+    <h2>Request a lesson</h2>
+    <p>Fill this in and WhatsApp opens with your message ready to send.</p>
+    <form id="f" onsubmit="return false">
+      <label>Learner’s name<input id="n" autocomplete="name" placeholder="e.g. Ama"></label>
+      <label>Level
+        <select id="l"><option>JHS 1</option><option>JHS 2</option><option>JHS 3 (BECE)</option><option>SHS 1</option><option>SHS 2</option><option>SHS 3 (WASSCE)</option></select>
+      </label>
+      <label>Subject
+        <select id="s"><option>Mathematics</option><option>Additional Mathematics</option><option>ICT</option><option>Accounting</option></select>
+      </label>
+      <label>Format
+        <select id="m"><option>face-to-face lessons in Takoradi</option><option>live online lessons</option></select>
+      </label>
+      <a class="btn" id="go" href="https://wa.me/233240955948" target="_blank" rel="noopener">Send on WhatsApp</a>
+    </form>
+    <div class="contact">
+      <p><b>JEG Vacation Classes</b><br>
+      Telephone/WhatsApp: <a href="tel:+233240955948">+233 24 095 5948</a><br>
+      Location: Takoradi, Ghana<br>
+      Online tutoring: Ghana and beyond</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">JEG Vacation Classes · Quality Teaching. Excellent Results.</div>
+</footer>
+
+<script>
+const PHONE = "233240955948";
+const $ = id => document.getElementById(id);
+function build(){
+  const name = $("n").value.trim() || "my child";
+  const msg = "Hello, I would like " + $("m").value + " in " + $("s").value +
+    " for " + name + " (" + $("l").value + "). Please share available days.";
+  $("go").href = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(msg);
+}
+["n","l","s","m"].forEach(i => $(i).addEventListener("input", build));
+build();
+</script>
+</body>
+</html>
